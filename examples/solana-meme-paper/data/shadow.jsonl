@@ -1,0 +1,1 @@
+{"ts_et": "2026-12-01 02:00:00 PM ET", "mint": "EXAMPLEMINT00000000000000000000000000000001", "symbol": "EXAMPLE", "stage": "rug_filters", "reject_reason": "EXAMPLE DATA: sample shadow row", "exit_reason": "would_have_stopped", "ret_pct": -12.0, "max_up_pct": 4.0, "max_down_pct": -12.0, "held_h": 2.0}

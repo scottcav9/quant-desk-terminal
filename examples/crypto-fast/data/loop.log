@@ -1,0 +1,65 @@
+EXAMPLE DATA ONLY — fake sample loop log for the public terminal demo. Not a live desk.
+=== 2026-12-01 09:05:00 AM ET ===
+Crypto FAST mode — SIMULATED — EXAMPLE DATA — 2026-12-01 09:05 AM ET — not a live desk
+Equity $5,000.00  cash $5,000.00  kill switch: CLEAR
+  regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+  lessons: 0 active, 0 candidate, 0 archived
+  No simulated fills this pass.
+exit=0
+=== 2026-12-01 10:00:00 AM ET ===
+Crypto FAST mode — SIMULATED — EXAMPLE DATA — 2026-12-01 10:00 AM ET — not a live desk
+Equity $5,000.00  cash $4,190.40  kill switch: CLEAR
+  regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+  lessons: 0 active, 0 candidate, 0 archived
+  LINK  BUY signal: EXAMPLE 1h close 15.00 > prior-24h high 14.80, 50h SMA 14.50
+FILL (SIMULATED) BUY LINK qty 53.333333 @ 15.0000 notional $800.00 fee $9.60  [EXAMPLE DATA]
+  UNI   no setup: close 6.1000 vs prior-24h high 6.2000, 50h SMA 5.9000
+exit=0
+=== 2026-12-01 11:00:00 AM ET ===
+Crypto FAST mode — SIMULATED — EXAMPLE DATA — 2026-12-01 11:00 AM ET — not a live desk
+  LINK  HOLDING qty 53.333333 avg 15.0000 last 15.2000 (+1.33%) held 1.0h  TP 15.7500 / SL 14.6250
+Equity $5,040.00  cash $4,190.40  kill switch: CLEAR
+  regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+  lessons: 0 active, 0 candidate, 0 archived
+  UNI   no setup: close 6.0500 vs prior-24h high 6.2000, 50h SMA 5.9000
+  No simulated fills this pass.
+exit=0
+=== 2026-12-01 11:30:00 AM ET ===
+Crypto FAST mode — SIMULATED — EXAMPLE DATA — 2026-12-01 11:30 AM ET — not a live desk
+  LINK  HOLDING qty 53.333333 avg 15.0000 last 15.4000 (+2.67%) held 1.5h  TP 15.7500 / SL 14.6250
+Equity $5,010.80  cash $5,000.00  kill switch: CLEAR
+  regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+  lessons: 0 active, 0 candidate, 0 archived
+  LINK  SELL take profit: last 15.4000
+FILL (SIMULATED) SELL LINK qty 53.333333 @ 15.4000 notional $821.33 fee $9.86 pnl $10.80  [EXAMPLE DATA]
+  UNI   no setup: close 6.0000 vs prior-24h high 6.2000, 50h SMA 5.9000
+exit=0
+=== 2026-12-01 12:00:00 PM ET ===
+Crypto FAST mode — SIMULATED — EXAMPLE DATA — 2026-12-01 12:00 PM ET — not a live desk
+Equity $5,000.00  cash $4,190.40  kill switch: CLEAR
+  regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+  lessons: 0 active, 0 candidate, 0 archived
+  DOGE  BUY signal: EXAMPLE 1h close 0.1000 > prior-24h high 0.0980, 50h SMA 0.0950
+FILL (SIMULATED) BUY DOGE qty 8000 @ 0.10000000 notional $800.00 fee $9.60  [EXAMPLE DATA]
+  UNI   no setup: close 6.0000 vs prior-24h high 6.2000, 50h SMA 5.9000
+exit=0
+=== 2026-12-01 01:00:00 PM ET ===
+Crypto FAST mode — SIMULATED — EXAMPLE DATA — 2026-12-01 01:00 PM ET — not a live desk
+  DOGE  HOLDING qty 8000.000000 avg 0.10000000 last 0.10200 (+2.00%) held 1.0h  TP 0.10500000 / SL 0.09750000
+Equity $5,020.00  cash $4,190.40  kill switch: CLEAR
+  regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+  lessons: 0 active, 0 candidate, 0 archived
+  UNI   no setup: close 6.0000 vs prior-24h high 6.2000, 50h SMA 5.9000
+  LINK  no setup: close 15.2000 vs prior-24h high 15.4000, 50h SMA 14.80
+  No simulated fills this pass.
+exit=0
+=== 2026-12-01 02:00:00 PM ET ===
+Crypto FAST mode — SIMULATED — EXAMPLE DATA — 2026-12-01 02:00 PM ET — not a live desk
+  DOGE  HOLDING qty 8000.000000 avg 0.10000000 last 0.10750 (+7.50%) held 2.0h  TP 0.10500000 / SL 0.09750000
+Equity $5,050.40  cash $4,190.40  kill switch: CLEAR
+  regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+  lessons: 0 active, 0 candidate, 0 archived
+  UNI   no setup: close 6.0000 vs prior-24h high 6.2000, 50h SMA 5.9000
+  LINK  no setup: close 15.1000 vs prior-24h high 15.4000, 50h SMA 14.80
+  No simulated fills this pass.
+exit=0

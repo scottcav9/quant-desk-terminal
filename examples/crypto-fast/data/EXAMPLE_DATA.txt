@@ -1,0 +1,3 @@
+EXAMPLE DATA ONLY.
+These files are a small, invented sample so the terminal can render without a live desk.
+They are not a copy of a real or paper ledger, not a performance record, and not advice.

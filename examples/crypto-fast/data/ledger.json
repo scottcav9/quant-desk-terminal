@@ -1,0 +1,55 @@
+{
+  "account_name": "EXAMPLE paper desk \u2014 FAKE SAMPLE DATA, not a live ledger",
+  "entity_note": "EXAMPLE DATA ONLY. Simulated paper ledger for the public terminal demo. Not a live account, not copied from a running desk, and not a performance record.",
+  "currency": "USD",
+  "starting_cash": "5000.00",
+  "cash": "4190.40",
+  "created_at": "2026-12-01T14:00:00Z",
+  "updated_at": "2026-12-01T19:00:00Z",
+  "positions": {
+    "DOGE": {
+      "qty": "8000",
+      "avg_cost": "0.1012",
+      "cost_basis": "809.60",
+      "entry_px": "0.10000000",
+      "opened_utc": "2026-12-01T17:00:00Z"
+    }
+  },
+  "realized_pnl": "10.80",
+  "fees_paid": "29.20",
+  "trade_count": 3,
+  "last_signal_bar": null,
+  "config": {
+    "taker_fee": "0.012",
+    "slippage": "0.001",
+    "cash_floor_pct": "0.20",
+    "max_position_pct": "0.20",
+    "min_order_usd": "25",
+    "take_profit_pct": "0.05",
+    "stop_loss_pct": "0.025",
+    "max_hold_hours": 24,
+    "breakout_bars": 24,
+    "trend_sma": 50,
+    "timeframe": 3600,
+    "universe": [
+      "XRP",
+      "AVAX",
+      "LINK",
+      "UNI",
+      "DOGE",
+      "PEPE",
+      "LTC"
+    ],
+    "data_source": "Gemini public REST API (example data; no authentication)",
+    "fee_source": "example: 1.200% taker assumption",
+    "max_slippage": "0.02",
+    "min_position_pct": "0.02"
+  },
+  "daily_state": {
+    "day_et": "2026-12-01",
+    "start_equity": "5000.00",
+    "start_ts": "2026-12-01T05:00:00Z",
+    "kill_reason": null,
+    "kill_ts": null
+  }
+}

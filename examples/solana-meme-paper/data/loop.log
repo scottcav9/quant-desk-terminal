@@ -1,0 +1,17 @@
+EXAMPLE DATA ONLY — fake sample loop log for the public terminal demo. Not a live desk.
+=== 2026-12-01 01:00:00 PM ET | EXECUTE | mode PAPER ===
+regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+lessons: 0 active, 0 candidate, 0 archived
+scan: 2 example pools in feeds, 1 new, 1 in waiting room
+  wait  EXAMPLE      liq $   15,000 vol1h $    8,000 age  20.0m  EXAMPLE DATA: sample wait
+shadow: 1 tracked, 0 closed this cycle
+equity $5,000.00 | cash $5,000.00 | open 0 | kill switches: clear
+exit=0
+=== 2026-12-01 02:00:00 PM ET | EXECUTE | mode PAPER ===
+regime: EXAMPLE — BTC and SOL not dumping (fake marks)
+lessons: 0 active, 0 candidate, 0 archived
+scan: 2 example pools in feeds, 0 new, 1 in waiting room
+  wait  SAMPLE       liq $   80,000 vol1h $   40,000 age  30.0m  EXAMPLE DATA: sample wait
+shadow: 1 tracked, 0 closed this cycle
+equity $5,000.00 | cash $5,000.00 | open 0 | kill switches: clear
+exit=0

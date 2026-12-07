@@ -1,0 +1,3 @@
+{"ts_utc": "2026-12-01T14:00:00Z", "ts_et": "2026-12-01 09:00:00 AM ET", "kind": "CREATED", "reason": "EXAMPLE DATA: fake sample ledger created for the public terminal demo", "details": {}}
+{"ts_utc": "2026-12-01T14:00:00Z", "ts_et": "2026-12-01 09:00:00 AM ET", "kind": "RESCALE", "reason": "EXAMPLE DATA: starting cash set to 5000", "details": {"starting_cash": "5000.00"}}
+{"ts_utc": "2026-12-01T05:00:00Z", "ts_et": "2026-12-01 12:00:00 AM ET", "kind": "DAY_START", "reason": "EXAMPLE DATA: day start mark", "details": {"start_equity": "5000.00"}}

@@ -1,0 +1,16 @@
+{
+  "_comment": "EXAMPLE DATA ONLY. Fake sample config for the public terminal demo. Not a live desk.",
+  "mode": "PAPER",
+  "start_cash_usd": 5000.0,
+  "poll_s": 60,
+  "exits": {
+    "stop_pct": 25,
+    "tp_multiple": 2.0,
+    "time_stop_h": 2
+  },
+  "risk": {
+    "max_open_positions": 3,
+    "daily_loss_stop_pct": 3,
+    "losing_streak_stop": 3
+  }
+}
